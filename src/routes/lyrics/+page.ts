@@ -24,6 +24,7 @@ import {
   deTreiZile,
   ziurelDeZi,
   doamneLerDomnului,
+  inSearaDeMosAjun
 } from '#lib/songs.ts';
 import { convertRomanianSymbols, removePunctuation } from '#lib/util.ts';
 import type { PageLoad } from './$types';
@@ -54,6 +55,7 @@ export const load = (() => {
     deTreiZile,
     ziurelDeZi,
     doamneLerDomnului,
+    inSearaDeMosAjun
   ];
 
   // Get completed songs only

@@ -545,7 +545,7 @@ export const doamneLerDomnului: Song = {
   displayLyrics: [
     ['Doamne, ler Domnului Doamne', 'Ia ieșiți boieri afară...', 'Ia ieșiți boieri afară.'],
     ['Doamne, ler Domnului Doamne', 'De vedeți ce să coboară...', 'De vedeți ce să coboară.'],
-    ['Doamne, ler Domnului Doamne', 'Să coboară două flori...', 'Să coboară două flori.'],
+    ['Doamne, ler Domnului Doamne', 'Să coboară două flori...', 'Să scoboară două flori.'],
     [
       'Doamne, ler Domnului Doamne',
       "Da' nu-s flori, că-s frățiori...",
@@ -553,5 +553,32 @@ export const doamneLerDomnului: Song = {
     ],
     ['Doamne, ler Domnului Doamne', 'Vin roșu să be` le dea...', 'Vin roșu să be` le dea.'],
     ['Doamne, ler Domnului Doamne.'],
+  ],
+};
+
+export const inSearaDeMosAjun: Song = {
+  title: 'În seara de Moș Ajun',
+  displayLyrics: [
+    [
+      'În seara de Moș Ajun',
+      'Toți copiii se adun',
+      'Și ascultă cu folos',
+      'Ce se spune de Hristos.',
+    ],
+    [
+      'Magii steaua urmăresc',
+      'Mergând ca să-L vadă',
+      'Îngerii din cer privesc',
+      'Cântând imn de slavă.',
+    ],
+    [
+      'Asta-i seara lui Ajun',
+      'Florile dalbe, flori de măr',
+      'Mâine-i ziua lui Crăciun',
+      'Florile dalbe, flori de măr',
+    ],
+    [
+      'Flori de măr...',
+    ],
   ],
 };
