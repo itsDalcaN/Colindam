@@ -1,14 +1,14 @@
 <script lang="ts">
   import Fuse from 'fuse.js'; // fuzzy search
-  import CollapsibleSection from '$lib/CollapsibleSection.svelte';
+  import CollapsibleSection from '#lib/CollapsibleSection.svelte';
   import {
     autoExpandOnSearchSetting,
     sortSongsAlphabeticallySetting,
     requireExactMatchSetting,
-  } from '$lib/stores';
-  import { convertRomanianSymbols, removePunctuation } from '$lib/util';
+  } from '#lib/stores.ts';
+  import { convertRomanianSymbols, removePunctuation } from '#lib/util.ts';
   import type { PageData } from './$types';
-  import type { Song } from '$lib/songs';
+  import type { Song } from '#lib/songs.ts';
   export let data: PageData;
 
   const initSongs = data.songs;

@@ -1,7 +1,7 @@
 <script>
   import '../app.postcss';
   import '../global.scss';
-  import Header from '$lib/Header.svelte';
+  import Header from '#lib/Header.svelte';
 </script>
 
 <header>

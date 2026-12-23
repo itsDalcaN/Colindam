@@ -24,8 +24,8 @@ import {
   deTreiZile,
   ziurelDeZi,
   doamneLerDomnului,
-} from '$lib/songs';
-import { convertRomanianSymbols, removePunctuation } from '$lib/util';
+} from '#lib/songs.ts';
+import { convertRomanianSymbols, removePunctuation } from '#lib/util.ts';
 import type { PageLoad } from './$types';
 
 export const load = (() => {
