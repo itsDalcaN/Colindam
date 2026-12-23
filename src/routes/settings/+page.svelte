@@ -3,7 +3,7 @@
     autoExpandOnSearchSetting,
     sortSongsAlphabeticallySetting,
     requireExactMatchSetting,
-  } from '$lib/stores';
+  } from '#lib/stores.ts';
   import SettingRow from '../../lib/SettingRow.svelte';
 </script>
 
